@@ -4,6 +4,7 @@ import { Card, Box } from './components/2-functional-component';
 import { Greeting } from './components/3-props';
 import { Blog } from './components/4-props-children';
 import { Product } from './components/5-react-styling';
+import { Parent } from './components/6-prop-drilling';
 
 function App() {
   return (
@@ -45,6 +46,10 @@ function App() {
         desc="teks bebas dulu deh"
         price={20_000_000}
       />
+
+      {/* 8. Props Drilling */}
+      <h1>6. Props Drilling</h1>
+      <Parent name={'ucup'} />
     </div>
   );
 }
