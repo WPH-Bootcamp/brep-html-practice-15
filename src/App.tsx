@@ -3,6 +3,7 @@ import { Biodata, Information } from './components/1-jsx-rules';
 import { Card, Box } from './components/2-functional-component';
 import { Greeting } from './components/3-props';
 import { Blog } from './components/4-props-children';
+import { Product } from './components/5-react-styling';
 
 function App() {
   return (
@@ -31,6 +32,19 @@ function App() {
       <Blog desc="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis similique laudantium unde saepe quos tempora! Natus eveniet fugiat quia voluptatem odit, error quas eum beatae, animi neque cum quisquam nulla?">
         <h1>Belajar Javascript</h1>
       </Blog>
+
+      {/* 7. React Styling */}
+      <h1>5. React Styling</h1>
+      <Product
+        productName="Computer"
+        desc="teks bebas dulu deh"
+        price={10_000_000}
+      />
+      <Product
+        productName="Laptop"
+        desc="teks bebas dulu deh"
+        price={20_000_000}
+      />
     </div>
   );
 }
